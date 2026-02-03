@@ -1,0 +1,21 @@
+event_registration.test:
+  path: '/event-registration-test'
+  defaults:
+    _controller: '\Drupal\event_registration\Controller\EventRegistrationController::content'
+    _title: 'Event Registration Test'
+  requirements:
+    _permission: 'access content'
+event_registration.settings:
+  path: '/admin/config/event-registration'
+  defaults:
+    _form: '\Drupal\event_registration\Form\EventSettingsForm'
+    _title: 'Event Registration Settings'
+  requirements:
+    _permission: 'administer site configuration'
+event_registration.form:
+  path: '/event/register'
+  defaults:
+    _form: '\Drupal\event_registration\Form\EventRegistrationForm'
+    _title: 'Event Registration'
+  requirements:
+    _permission: 'access content'
